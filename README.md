@@ -194,7 +194,7 @@ Runs daily via GitHub Actions cron.
 ## ▶️ Run Locally
 
 ```bash
-git clone https://github.com/Srirams02/fakestore-api-automation-framework.git
+git clone https://github.com/souravrajthakur/API_Automation.git
 cd fakestore-api-automation-framework
 mvn clean test
 ```
