@@ -173,7 +173,7 @@ fakestore-api-automation-framework/
 
 ## 📅 Scheduled Execution
 
-Runs daily via GitHub Actions cron.
+Runs daily at **6:00 AM IST** via GitHub Actions cron.
 
 ---
 

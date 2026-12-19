@@ -11,7 +11,7 @@ import static org.hamcrest.Matchers.*;
 
 @Epic("E-Commerce API")
 @Feature("Auth Module")
-@Owner("Sriram")
+@Owner("Sourav")
 public class AuthTests extends BaseTest {
 
     @Test

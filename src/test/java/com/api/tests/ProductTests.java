@@ -10,7 +10,7 @@ import static org.hamcrest.Matchers.*;
 
 @Epic("E-Commerce API")
 @Feature("Product Module")
-@Owner("Sriram")
+@Owner("Sourav")
 public class ProductTests extends BaseTest {
 
     @Test
